@@ -4,7 +4,7 @@ import * as Csv from './csv.js';
 import * as Drive from './drive.js';
 import { demo } from './demo.js';
 
-const VERSAO = '1.0.0';
+const VERSAO = '1.0.1';
 const DEMO = new URLSearchParams(location.search).has('demo') || !!window.BOLSO_DEMO;
 const { esc } = T, $ = s => document.querySelector(s);
 const p2 = n => String(n).padStart(2, '0');
