@@ -1,4 +1,4 @@
-const VERSAO = '1.0.0';
+const VERSAO = '1.0.1';
 const CACHE = 'bolso-' + VERSAO;
 const ARQUIVOS = ['./', 'index.html', 'app.css', 'app.js', 'telas.js', 'calc.js', 'csv.js', 'drive.js', 'config.js', 'demo.js', 'manifest.webmanifest', 'fonte.woff2', 'logo.svg', 'icon-192.png', 'icon-512.png', 'icon-mask-512.png', 'icon-180.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQUIVOS.map(a => new Request(a, { cache: 'reload' }))))));
